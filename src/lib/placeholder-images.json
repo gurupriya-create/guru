@@ -1,3 +1,31 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "tshirt",
+      "name": "Classic T-Shirt",
+      "description": "A classic crew-neck white t-shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1714070700737-24acfe6b957c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0c2hpcnR8ZW58MHx8fHwxNzU4ODcyNTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tshirt",
+      "width": 400,
+      "height": 500
+    },
+    {
+      "id": "dress",
+      "name": "Summer Dress",
+      "description": "A light, floral-patterned summer dress.",
+      "imageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkcmVzc3xlbnwwfHx8fDE3NTg4NzI1MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dress",
+      "width": 400,
+      "height": 800
+    },
+    {
+      "id": "saree",
+      "name": "Elegant Saree",
+      "description": "A traditional elegant red and gold saree.",
+      "imageUrl": "https://images.unsplash.com/photo-1609748340041-f5d61e061ebc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYXJlZXxlbnwwfHx8fDE3NTg4Nzc3OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saree",
+      "width": 600,
+      "height": 900
+    }
+  ]
 }
